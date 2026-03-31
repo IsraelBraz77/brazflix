@@ -1,0 +1,172 @@
+/* Estilo inspirado na Netflix */
+:root {
+    --background: #141414; /* cor principal de fundo */
+    --surface: #1f1f1f; /* cor de superfície para cards e painéis */
+    --text: #e5e5e5; /* cor padrão do texto */
+    --muted: #8c8c8c; /* cor para texto ou elementos menos importantes */
+    --accent: #e50914; /* cor de destaque estilo Netflix */
+    --shadow: 0 20px 40px rgba(0, 0, 0, 0.45); /* sombra suave para profundidade */
+}
+
+.light-theme {
+    --background: #f6f6f6; /* fundo claro */
+    --surface: #ffffff; /* superfície clara para cards */
+    --text: #111111; /* texto escuro para contraste */
+    --muted: #606060; /* texto secundário em modo claro */
+    --accent: #e50914; /* mantém o destaque vermelho */
+    --shadow: 0 20px 40px rgba(0, 0, 0, 0.12); /* sombra mais suave */
+}
+
+.light-theme body {
+    background: radial-gradient(circle at top, rgba(0, 0, 0, 0.06), transparent 25%),
+                linear-gradient(180deg, #f6f6f6 0%, #e8e8e8 100%);
+}
+
+.light-theme section {
+    background: rgba(255, 255, 255, 0.92); /* painel claro */
+    border-color: rgba(0, 0, 0, 0.08); /* borda suave em modo claro */
+}
+
+.light-theme .profile {
+    background: rgba(0, 0, 0, 0.03); /* card levemente escuro no modo claro */
+    border-color: rgba(0, 0, 0, 0.08); /* borda mais visível no modo claro */
+}
+
+.light-theme .profile figcaption {
+    background: rgba(255, 255, 255, 0.8); /* caption claro */
+    color: #111111;
+}
+
+.light-theme h1 {
+    color: #111111;
+}
+
+* {
+    box-sizing: border-box; /* inclui padding e borda no cálculo de largura/altura */
+}
+
+html, body {
+    margin: 0; /* remove margens padrão do navegador */
+    padding: 0; /* remove padding padrão do navegador */
+    min-height: 100%; /* garante que o body ocupe pelo menos toda a altura da tela */
+}
+
+body {
+    background-color: #141414;
+    color: #fff;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Geist', sans-serif;
+}
+
+.conteudo-principal {
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 3.5vw;
+    font-weight: 300;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.lista-perfis {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2vw;
+    margin-bottom: 50px;
+    list-style: none;
+    padding: 0;
+}
+
+.item-perfil {
+    width: 10vw;
+    min-width: 120px;
+    max-width: 200px;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ---------- AVATAR ---------- */
+
+.avatar-container {
+    margin: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icone-avatar {
+    width: 100%;
+    height: 100%;
+}
+
+.icone-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    outline: 2px solid transparent;
+    /* reserva espaço */
+    transition: outline-color 0.3s;
+}
+
+/* ---------- NOME ---------- */
+
+.nome-perfil {
+    font-size: 1.2vw;
+    margin-top: 8px;
+    color: #808080;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+/* ---------- HOVER UNIFICADO ---------- */
+
+.perfil:hover img {
+    outline-color: #fff;
+}
+
+.perfil:hover .nome-perfil {
+    color: #fff;
+}
+
+/* ---------- GERENCIAR ---------- */
+
+.gerenciar {
+    display: flex; /* centraliza o botão */
+    justify-content: center;
+    margin-top: 3rem; /* distancia maior abaixo dos perfis */
+}
+
+.botao-gerenciar {
+    background: transparent;
+    border: 1px solid grey;
+    color: grey;
+    padding: 10px 30px;
+    font-size: 1vw;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    font-weight: 200;
+    transition: all 0.3s;
+    min-width: 180px; /* mantém o botão alinhado e visível */
+}
+
+.botao-gerenciar:hover {
+    border-color: #e5e5e5;
+    color: #e5e5e5;
+}
